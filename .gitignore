@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.idea/
+*.xls
+*.doc
+*.docx
+*.zip
+temp/
